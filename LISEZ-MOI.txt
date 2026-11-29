@@ -1,0 +1,16 @@
+LEONIDA — Carnet GTA VI (non officiel) — V1, 29 novembre 2026
+
+INSTALLATION SUR IPHONE
+Ce dossier contient une web-app (PWA), pas un fichier iOS .ipa.
+1. Décompressez le ZIP. Hébergez index.html, manifest.webmanifest, sw.js et les deux icônes ensemble sur un hébergement statique HTTPS (par exemple GitHub Pages ou Netlify).
+2. Ouvrez l’adresse HTTPS obtenue dans Safari sur votre iPhone.
+3. Partager > Sur l’écran d’accueil > Ajouter. Si proposé, activez « Ouvrir comme app web ».
+4. Laissez la première ouverture se terminer avec une connexion internet. Les fiches sont ensuite consultables hors ligne ; la carte externe nécessite Internet.
+
+Aucun hébergement n’est créé ou payé par cette livraison. Le fichier HTML seul contient les données et les fonctions, mais iOS peut le présenter en aperçu statique depuis Fichiers/ChatGPT : dans ce cas l'hébergement HTTPS est nécessaire.
+
+DONNÉES
+195 fiches : guide chapitres, armes, véhicules, objets, secrets, statistiques, commandes et astuces. Les repères cartographiques précis sont accessibles sur la carte GTABase externe (6 510 emplacements / 115 catégories au 28 novembre 2026). Les catégories sans filtre direct renvoient à la carte générale. Le site externe peut bloquer l’affichage intégré ; le lien externe reste disponible. Les listes locales sont une sélection et ne prétendent pas être exhaustives. Certaines informations communautaires reprises des guides précédents restent à confirmer. Les compteurs sont indicatifs. Pas de synchronisation avec Xbox ni entre les suivis GTABase et Leonida. Les sauvegardes sont locales au navigateur ; export JSON recommandé.
+
+Sources : GTABase https://www.gtabase.com/gta-6/map/ ; VI Field Guide https://vifieldguide.com/guides/missables/ ; PowerPyx https://www.powerpyx.com/gta-6-100-completion-checklist-guide ; guide commandes https://www.gtabase.com/fr/articles/gta-6/guide-des-commandes-de-gta-6-ps5-xbox .
+Application de fan indépendante, ni affiliée ni approuvée par Rockstar Games ou Take-Two. Aucun fond de carte propriétaire n’est redistribué.

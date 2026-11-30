@@ -1,6 +1,183 @@
 {
   "schema": 1,
-  "checkedAt": null,
-  "summary": "Synchronisation initialisée. Première vérification quotidienne prévue le 30 novembre à 7 h (heure de Paris).",
-  "entries": []
+  "checkedAt": "2026-11-30T06:02:17.149Z",
+  "summary": "30 novembre : fontaine de Capri (bonus temporaire), rappel du correctif Xbox du 23 novembre, journal cartographique du 29 novembre et correction de 12 fiches de lectures accessibles hors chapitre. Aucun correctif plus récent confirmé dans les sources consultées. Aucun spoiler ni exploit ajouté.",
+  "entries": [
+    {
+      "id": "stat-fontaine-capri",
+      "cat": "stat",
+      "title": "Fontaine de jouvence",
+      "desc": "Boire à la petite fontaine sous le kiosque au sud de Capri procure un bonus temporaire de santé, endurance et concentration. Durée et répétition non établies avec certitude.",
+      "ch": 1,
+      "zone": "Capri, près de Woodhatch",
+      "urgent": false,
+      "link": "https://getvicekeys.com/guides/gta-6-capri-fountain-of-youth",
+      "tag": "Guides recoupés — vérifié le 30/11/2026"
+    },
+    {
+      "id": "patch-20261123",
+      "cat": "conseil",
+      "title": "Correctif Xbox 1.0.2.2 du 23 novembre",
+      "desc": "Sept corrections rapportées : stabilité, météo, sauvegarde automatique, appels nécessaires à la progression, indice de recherche, exercice de soulevé de terre et remise des sacs par le partenaire. Aucun correctif spécifique Series S annoncé dans ces notes.",
+      "ch": 0,
+      "zone": "Xbox Series X|S",
+      "urgent": false,
+      "link": "https://www.purexbox.com/news/2026/11/gta-6-update-now-live-on-xbox-series-xs-includes-seven-official-fixes",
+      "tag": "Notes Rockstar relayées par Pure Xbox et GTA Wiki — 30/11/2026"
+    },
+    {
+      "id": "atlas-gps-changelog",
+      "cat": "conseil",
+      "title": "Carte communautaire : nouveautés",
+      "desc": "GTA6GPS annonce 3 741 repères au 29 novembre, dont un véhicule unique ajouté ce jour-là. Le modèle précis n’est pas établi par le journal consulté. Carte complémentaire non officielle.",
+      "ch": 0,
+      "zone": "Leonida",
+      "urgent": false,
+      "link": "https://gta6gps.com/map/whats-new",
+      "tag": "Journal de la carte consulté le 30/11/2026"
+    },
+    {
+      "id": "lectures-seuil-100",
+      "cat": "conseil",
+      "title": "Lectures : objectif 100 %",
+      "desc": "PowerPyx indique 27 titres dans la catégorie magazines, livres et BD, et un objectif de 30 lectures en incluant les échanges de livres. Un même titre ne compte qu’une fois. Des exemplaires alternatifs restent accessibles après les chapitres.",
+      "ch": 0,
+      "zone": "Menu Progression > Collections > Exploration",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Guide PowerPyx du 18/11/2026 — vérifié le 30/11/2026"
+    },
+    {
+      "id": "e14",
+      "cat": "collection",
+      "title": "Ashes of Glory",
+      "desc": "Autre exemplaire : cuisine d’une maison au nord de l’appartement de Tyrone. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "La Perle",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e15",
+      "cat": "collection",
+      "title": "Lethal By Design",
+      "desc": "Autre exemplaire : chambre d’un appartement au troisième étage au sud-ouest de WHS. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Ocean Beach",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e16",
+      "cat": "collection",
+      "title": "Orca: A Whole Different Animal",
+      "desc": "Autre exemplaire : table du Chicky’s Tiki Bar. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Southwind",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e17",
+      "cat": "collection",
+      "title": "Off the Hook",
+      "desc": "Autre exemplaire : rayon magazines du 24/7. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Key Lento",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e18",
+      "cat": "collection",
+      "title": "Body Copy",
+      "desc": "Autre exemplaire : rayon magazines du 24/7. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Hamlet",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e29",
+      "cat": "collection",
+      "title": "Help Me Help You Help Me",
+      "desc": "Autre exemplaire : salon d’une maison au nord de Peewees. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Belville",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e45",
+      "cat": "collection",
+      "title": "Passion B.C.",
+      "desc": "Autre exemplaire : chambre du motel à l’est de Fast Cash. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Little Cuba",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "e46",
+      "cat": "collection",
+      "title": "Two Pricks in the Bush",
+      "desc": "Autre exemplaire : chambre à l’étage d’une maison sur la route nord-ouest. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Capri",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "mag-foiled",
+      "cat": "collection",
+      "title": "Foiled",
+      "desc": "Rayon magazines d’Eager Beaver Express. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Port Gellhorn",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "mag-ratface",
+      "cat": "collection",
+      "title": "Ratface (numéro 1)",
+      "desc": "Rayon magazines du Ron Stop’n’Snack. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Little Cuba",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "mag-special-friends",
+      "cat": "collection",
+      "title": "Special Friends Force (numéro 1)",
+      "desc": "Rayon magazines du 24/7. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Hamlet",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    },
+    {
+      "id": "mag-bombazo",
+      "cat": "collection",
+      "title": "¡BOMBAZO! (numéro 2342)",
+      "desc": "Rayon magazines du 24/7. Le titre compte une seule fois pour la collection ; cet exemplaire est indiqué comme accessible hors des événements de l’histoire.",
+      "ch": 0,
+      "zone": "Hamlet",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+      "tag": "Emplacement alternatif documenté par PowerPyx — 30/11/2026"
+    }
+  ]
 }

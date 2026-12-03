@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-02T05:59:36Z",
-  "summary": "2 décembre : référence officielle du correctif 930.087.001 retrouvée, correction du total GTA6GPS à 3 768 repères (3 retraits). Aucun nouveau correctif ni emplacement individuel suffisamment recoupé. Aucun spoiler ni exploit ajouté.",
+  "checkedAt": "2026-12-03T05:59:40Z",
+  "summary": "3 décembre : précision du correctif officiel du 30 novembre et ajout d’une analyse graphique du correctif du 23 novembre, sans extrapolation à la Series S. GTA6GPS reste à 3 768 repères. Aucun nouveau correctif ni emplacement individuel suffisamment recoupé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -183,12 +183,23 @@
       "id": "patch-20261130",
       "cat": "conseil",
       "title": "Correctif Rockstar 930.087.001 du 30 novembre 2026",
-      "desc": "Mise à jour annoncée pour Xbox Series X|S et PS5, sans nouveau contenu annoncé. Corrections des missions bloquées, changements de personnage, plantages, sauvegardes automatiques, GPS, vêtements disparus, achats d’armes, récompenses de cascades et suivi de progression. Corrections également pour la pêche, le mini-golf, le billard et la plongée. Vérifier la disponibilité dans Mes jeux et applications > Gérer > Mises à jour.  Référence officielle : 930.087.001. MP1st rapporte la version Xbox 1.0.3.0 et environ 2,3 Go. Correction de la fréquence d’images après reprise sur Series X et S. En cas de blocage de Catering Truck, Rockstar recommande de redémarrer le jeu.",
+      "desc": "Mise à jour annoncée pour Xbox Series X|S et PS5, sans nouveau contenu annoncé. Corrections des missions bloquées, changements de personnage, plantages, sauvegardes automatiques, GPS, vêtements disparus, achats d’armes, récompenses de cascades et suivi de progression. Corrections également pour la pêche, le mini-golf, le billard et la plongée. Vérifier la disponibilité dans Mes jeux et applications > Gérer > Mises à jour.  Référence officielle : 930.087.001. MP1st rapporte la version Xbox 1.0.3.0 et environ 2,3 Go. Correction de la fréquence d’images après reprise sur Series X et S. Pour un blocage de la mission Fully Catered lié à un doublon, Rockstar indique que redémarrer le jeu permet de résoudre le problème. Le correctif traite également les anomalies de textures, reflets, ombres et affichage des véhicules.",
       "ch": 0,
       "zone": "Xbox Series X|S",
       "urgent": false,
       "link": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
-      "tag": "Notes officielles Rockstar du 30/11 — vérifiées le 02/12/2026"
+      "tag": "Notes officielles Rockstar du 30/11 — revérifiées le 03/12/2026"
+    },
+    {
+      "id": "conseil-graphismes-patch-20261123",
+      "cat": "conseil",
+      "title": "Qualité graphique après le correctif du 23 novembre",
+      "desc": "Les comparaisons Digital Foundry entre les versions de lancement et du 23 novembre ne montrent pas de dégradation graphique notable sur PS5, PS5 Pro et Xbox Series X. La météo peut modifier la perception de l’éclairage. Aucun résultat spécifique à la Series S ni au correctif du 30 novembre dans cette comparaison : ne pas extrapoler.",
+      "ch": 0,
+      "zone": "Réglages et performances",
+      "urgent": false,
+      "link": "https://www.notebookcheck.net/GTA-6-s-reported-graphics-downgrade-analyzed-by-Digital-Foundry.1464583.0.html",
+      "tag": "Analyse Digital Foundry relayée par Notebookcheck et PC Guide — 03/12/2026"
     }
   ]
 }

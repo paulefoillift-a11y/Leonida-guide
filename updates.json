@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-03T05:59:40Z",
-  "summary": "3 décembre : précision du correctif officiel du 30 novembre et ajout d’une analyse graphique du correctif du 23 novembre, sans extrapolation à la Series S. GTA6GPS reste à 3 768 repères. Aucun nouveau correctif ni emplacement individuel suffisamment recoupé.",
+  "checkedAt": "2026-12-04T05:55:23.485Z",
+  "summary": "4 décembre : GTA6GPS passe à 3 770 repères (+2 boîtes jaunes). Ajout d’un conseil recoupé sur leur butin aléatoire. Le dernier correctif officiel identifié reste celui du 30 novembre. Aucun nouvel emplacement individuel suffisamment recoupé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS affiche 3 768 repères au 1er décembre : 28 ajouts et 3 retraits ce jour-là, soit +25 nets par rapport aux 3 743 du 30 novembre. Ajouts : 15 tags No Flusher, 11 variantes d’armes et 2 repères Randy’s Wish List. Identités individuelles non recoupées. Carte communautaire non officielle.",
+      "desc": "GTA6GPS affiche 3 770 repères au 3 décembre : deux nouveaux repères de boîtes jaunes à butin depuis les 3 768 du 1er décembre. Le 1er décembre : 28 ajouts et 3 retraits, dont 15 tags No Flusher, 11 variantes d’armes et 2 repères Randy’s Wish List. Identités individuelles non recoupées. Carte communautaire non officielle.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 02/12/2026"
+      "tag": "Journal de la carte consulté le 04/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -200,6 +200,17 @@
       "urgent": false,
       "link": "https://www.notebookcheck.net/GTA-6-s-reported-graphics-downgrade-analyzed-by-Digital-Foundry.1464583.0.html",
       "tag": "Analyse Digital Foundry relayée par Notebookcheck et PC Guide — 03/12/2026"
+    },
+    {
+      "id": "conseil-boites-jaunes-aleatoires",
+      "cat": "conseil",
+      "title": "Boîtes jaunes : butin aléatoire",
+      "desc": "Les boîtes jaunes peuvent contenir des cartes à collectionner, de l’argent ou des objets divers ; leur contenu varie selon les joueurs. Une carte obtenue ainsi compte pour la collection, mais pour rechercher un titre précis, privilégier les emplacements fixes documentés. GTA Base recense 719 repères de boîtes au 3 décembre ; ce nombre communautaire n’est pas un total officiel.",
+      "ch": 0,
+      "zone": "Leonida",
+      "urgent": false,
+      "link": "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box",
+      "tag": "GTA Base et VI Field Guide recoupés — 04/12/2026"
     }
   ]
 }

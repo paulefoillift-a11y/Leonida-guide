@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-04T05:55:23.485Z",
-  "summary": "4 décembre : GTA6GPS passe à 3 770 repères (+2 boîtes jaunes). Ajout d’un conseil recoupé sur leur butin aléatoire. Le dernier correctif officiel identifié reste celui du 30 novembre. Aucun nouvel emplacement individuel suffisamment recoupé.",
+  "checkedAt": "2026-12-05T06:02:02.859Z",
+  "summary": "5 décembre : 102 repères supplémentaires sur GTA6GPS (3 872 au total). Deux fiches sur les flamants et les météorites, dont le total reste incertain. Aucun correctif plus récent que celui du 30 novembre identifié. Aucun nouvel emplacement individuel recoupé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS affiche 3 770 repères au 3 décembre : deux nouveaux repères de boîtes jaunes à butin depuis les 3 768 du 1er décembre. Le 1er décembre : 28 ajouts et 3 retraits, dont 15 tags No Flusher, 11 variantes d’armes et 2 repères Randy’s Wish List. Identités individuelles non recoupées. Carte communautaire non officielle.",
+      "desc": "GTA6GPS annonce 3 872 repères au 4 décembre, soit 102 ajouts depuis le 3 décembre : 57 flamants, 40 météorites et 5 repères Randy’s Wish List. Il s’agit d’ajouts à la carte communautaire, pas de nouveau contenu Rockstar. Emplacements individuels non recoupés.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 04/12/2026"
+      "tag": "Journal de la carte consulté le 05/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -211,6 +211,28 @@
       "urgent": false,
       "link": "https://www.gtabase.com/gta-6/map/?feature=yellow-loot-box",
       "tag": "GTA Base et VI Field Guide recoupés — 04/12/2026"
+    },
+    {
+      "id": "collection-flamants-seuil",
+      "cat": "collection",
+      "title": "Flamants : objectif 100 %",
+      "desc": "Les guides communautaires recensent 125 flamants à collectionner, dont 100 nécessaires pour la progression à 100 %. Ceux au bec noir et blanc comptent, contrairement aux décorations au bec jaune et noir. Suivre la collection dans le menu Progression.",
+      "ch": 0,
+      "zone": "Leonida",
+      "urgent": false,
+      "link": "https://gta.guide/gta-6/guides/collectibles-100-percent",
+      "tag": "Recoupé avec VI Field Guide et GTA Rocks — 05/12/2026"
+    },
+    {
+      "id": "collection-meteorites-optionnelles",
+      "cat": "collection",
+      "title": "Météorites : collection facultative",
+      "desc": "Les fragments lumineux sont une collection facultative hors objectif 100 %. Les guides divergent sur le nombre total ; ne pas considérer le nombre de repères cartographiques comme un total définitif.",
+      "ch": 0,
+      "zone": "Leonida",
+      "urgent": false,
+      "link": "https://gta6-life.com/en/guides/gta-6-meteorites/",
+      "tag": "Guides communautaires recoupés — total non confirmé — 05/12/2026"
     }
   ]
 }

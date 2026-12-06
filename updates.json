@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-05T06:02:02.859Z",
-  "summary": "5 décembre : 102 repères supplémentaires sur GTA6GPS (3 872 au total). Deux fiches sur les flamants et les météorites, dont le total reste incertain. Aucun correctif plus récent que celui du 30 novembre identifié. Aucun nouvel emplacement individuel recoupé.",
+  "checkedAt": "2026-12-06T06:01:31Z",
+  "summary": "6 décembre : GTA6GPS annonce 618 repères supplémentaires depuis le 4 décembre, soit 4 490 au total. Aucun emplacement individuel nouvellement recoupé. Le correctif Rockstar du 30 novembre reste le dernier identifié ; aucune date officielle pour le suivant.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -22,19 +22,19 @@
       "ch": 0,
       "zone": "Xbox Series X|S",
       "urgent": false,
-      "link": "https://www.purexbox.com/news/2026/11/gta-6-update-now-live-on-xbox-series-xs-includes-seven-official-fixes",
-      "tag": "Notes Rockstar relayées par Pure Xbox et GTA Wiki — 30/11/2026"
+      "link": "https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s?pubDate=20261123",
+      "tag": "Notes officielles Rockstar du 23/11 — vérifiées le 06/12/2026"
     },
     {
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 3 872 repères au 4 décembre, soit 102 ajouts depuis le 3 décembre : 57 flamants, 40 météorites et 5 repères Randy’s Wish List. Il s’agit d’ajouts à la carte communautaire, pas de nouveau contenu Rockstar. Emplacements individuels non recoupés.",
+      "desc": "GTA6GPS annonce 4 490 repères au 6 décembre : 312 ajouts le 5 décembre (199 cartes, 55 styles, 31 découvertes sous-marines, 24 boîtes jaunes, 2 collections Kenton, 1 touriste disparu) et 306 le 6 décembre (117 véhicules uniques, 82 œuvres Ahol, 55 événements aléatoires, 27 variantes d’armes, 13 coffres, 12 easter eggs). Ce sont des repères communautaires, pas du nouveau contenu Rockstar. Emplacements individuels non recoupés.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 05/12/2026"
+      "tag": "Journal de la carte consulté le 06/12/2026"
     },
     {
       "id": "lectures-seuil-100",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-06T06:01:31Z",
-  "summary": "6 décembre : GTA6GPS annonce 618 repères supplémentaires depuis le 4 décembre, soit 4 490 au total. Aucun emplacement individuel nouvellement recoupé. Le correctif Rockstar du 30 novembre reste le dernier identifié ; aucune date officielle pour le suivant.",
+  "checkedAt": "2026-12-07T05:59:15Z",
+  "summary": "7 décembre : GTA6GPS annonce 4 494 repères, soit 4 de plus que lors du dernier relevé. Deux cartes supplémentaires sont comptabilisées le 6 décembre, puis un commerce et un véhicule le 7. Aucun emplacement individuel nouvellement recoupé. Le correctif Rockstar du 30 novembre reste le dernier identifié ; aucun correctif du 7 décembre confirmé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 4 490 repères au 6 décembre : 312 ajouts le 5 décembre (199 cartes, 55 styles, 31 découvertes sous-marines, 24 boîtes jaunes, 2 collections Kenton, 1 touriste disparu) et 306 le 6 décembre (117 véhicules uniques, 82 œuvres Ahol, 55 événements aléatoires, 27 variantes d’armes, 13 coffres, 12 easter eggs). Ce sont des repères communautaires, pas du nouveau contenu Rockstar. Emplacements individuels non recoupés.",
+      "desc": "GTA6GPS annonce 4 494 repères au 7 décembre. Le bilan du 6 décembre est corrigé à 308 ajouts et 4 492 repères, avec deux cartes supplémentaires. Le 7 décembre, la carte signale Xero Food Mart (Buckskin Swamp) et Maibatsu Pacific Manchez, tous deux dans Kelly County. Ces deux repères sont annoncés par la carte communautaire, sans confirmation indépendante de leur emplacement ou des conditions d’accès. Il ne s’agit pas de nouveau contenu Rockstar.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 06/12/2026"
+      "tag": "Journal de la carte consulté le 07/12/2026"
     },
     {
       "id": "lectures-seuil-100",

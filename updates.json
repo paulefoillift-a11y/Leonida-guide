@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-07T05:59:15Z",
-  "summary": "7 décembre : GTA6GPS annonce 4 494 repères, soit 4 de plus que lors du dernier relevé. Deux cartes supplémentaires sont comptabilisées le 6 décembre, puis un commerce et un véhicule le 7. Aucun emplacement individuel nouvellement recoupé. Le correctif Rockstar du 30 novembre reste le dernier identifié ; aucun correctif du 7 décembre confirmé.",
+  "checkedAt": "2026-12-08T06:04:58Z",
+  "summary": "8 décembre : GTA6GPS annonce 4 492 repères après trois suppressions et un ajout de météorite depuis le dernier relevé. Deux fiches originales précisées : sauvegardes distinctes, absence de menu de rejeu et distinction entre objectif 100 % et extras manquables. Aucun nouveau correctif Rockstar identifié depuis le 30 novembre.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 4 494 repères au 7 décembre. Le bilan du 6 décembre est corrigé à 308 ajouts et 4 492 repères, avec deux cartes supplémentaires. Le 7 décembre, la carte signale Xero Food Mart (Buckskin Swamp) et Maibatsu Pacific Manchez, tous deux dans Kelly County. Ces deux repères sont annoncés par la carte communautaire, sans confirmation indépendante de leur emplacement ou des conditions d’accès. Il ne s’agit pas de nouveau contenu Rockstar.",
+      "desc": "GTA6GPS annonce 4 492 repères au 8 décembre, contre 4 494 lors du relevé précédent. Son journal révisé indique trois ajouts le 7 décembre (Xero Food Mart, Maibatsu Pacific Manchez et un repère de météorite), puis trois suppressions le 8 décembre, sans préciser les repères supprimés. Les emplacements individuels ne sont pas indépendamment confirmés. Il ne s’agit pas de nouveau contenu Rockstar.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 07/12/2026"
+      "tag": "Journal de la carte consulté le 08/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -233,6 +233,28 @@
       "urgent": false,
       "link": "https://gta6-life.com/en/guides/gta-6-meteorites/",
       "tag": "Guides communautaires recoupés — total non confirmé — 05/12/2026"
+    },
+    {
+      "id": "e194",
+      "cat": "conseil",
+      "title": "Sauvegardes",
+      "desc": "Active la sauvegarde automatique et conserve des sauvegardes manuelles dans des emplacements distincts avant les missions importantes et chaque changement de chapitre. Les guides VI Field Guide, GTAside et VICE indiquent qu’il n’existe pas de menu permettant de rejouer les missions terminées. Pour revenir en arrière, charge une ancienne sauvegarde sans écraser ta partie actuelle.",
+      "ch": 0,
+      "zone": "Xbox Series S",
+      "urgent": false,
+      "link": "https://vifieldguide.com/guides/missables/",
+      "tag": "Guides recoupés — 08/12/2026"
+    },
+    {
+      "id": "e59",
+      "cat": "chapitre",
+      "title": "Objectif 100 %",
+      "desc": "Poursuis en exploration libre après l’histoire. Les guides VI Field Guide, GTAside et VICE indiquent que les éléments requis pour les 100 % restent accessibles ; certains objets uniques et activités facultatives peuvent toutefois être manqués définitivement. Conserve des sauvegardes distinctes.",
+      "ch": 5,
+      "zone": "Toute Leonida",
+      "urgent": false,
+      "link": "https://gtaside.com/tips/gta6/missables/",
+      "tag": "Guides recoupés — 08/12/2026"
     }
   ]
 }

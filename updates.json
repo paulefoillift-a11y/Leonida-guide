@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-09T05:57:43Z",
-  "summary": "9 décembre : correctif officiel du 8 décembre confirmé, version Xbox 1.0.3.1 rapportée. Trois blocages de missions et dix problèmes généraux corrigés. Carte GTA6GPS inchangée à 4 492 repères. Aucun nouvel emplacement individuel suffisamment recoupé.",
+  "checkedAt": "2026-12-10T05:57:34.485Z",
+  "summary": "10 décembre : guides de plongée recoupés (33 découvertes et 5 collections de Kenton sur 7 pour les 100 %). Activité Kitty Litter documentée par deux guides, sans total définitif retenu. Carte GTA6GPS inchangée à 4 492 repères ; dernier correctif officiel identifié : 8 décembre.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -34,7 +34,7 @@
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 08/12/2026"
+      "tag": "Journal de la carte consulté le 10/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -266,6 +266,50 @@
       "urgent": false,
       "link": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
       "tag": "Notes officielles Rockstar du 08/12/2026 ; version Xbox rapportée — vérifié le 09/12/2026"
+    },
+    {
+      "id": "e8",
+      "cat": "chapitre",
+      "title": "Kenton",
+      "desc": "La mission Island Dreams au chapitre 1 débloque le matériel de plongée et le détecteur de métaux. Retrouver Kenton à Key Lento ; les sites de trésors apparaissent sur la carte après cette activité.",
+      "ch": 1,
+      "zone": "Key Lento",
+      "urgent": false,
+      "link": "https://gta.guide/gta-6/guides/underwater-discoveries",
+      "tag": "Guides recoupés — 10/12/2026"
+    },
+    {
+      "id": "e161",
+      "cat": "conseil",
+      "title": "Trésors sous-marins",
+      "desc": "Les guides concordent : 33 découvertes sous-marines et 5 collections de Kenton sur 7 sont nécessaires aux 100 %. Une découverte est validée en visitant le site ; une collection exige de récupérer ses trésors. Les emplacements approximatifs restent à vérifier.",
+      "ch": 0,
+      "zone": "Leonida",
+      "urgent": false,
+      "link": "https://leonidawikis.com/en/collectibles/underwater-discoveries",
+      "tag": "Guides recoupés — 10/12/2026"
+    },
+    {
+      "id": "e176",
+      "cat": "conseil",
+      "title": "Équipement de Kenton",
+      "desc": "Équipe le matériel de plongée à la surface avant de te mettre à l’eau. Le détecteur de métaux sert aux trésors de Kenton, pas à la simple validation des découvertes sous-marines.",
+      "ch": 0,
+      "zone": "Key Lento",
+      "urgent": false,
+      "link": "https://gta6sec.com/collectibles/underwater-discoveries.html",
+      "tag": "Guides recoupés — 10/12/2026"
+    },
+    {
+      "id": "activite-kitty-litter",
+      "cat": "secret",
+      "title": "Activité facultative Kitty Litter",
+      "desc": "Les guides Push Square et PowerPyx documentent cette activité du chapitre 3. Les messages reçus en jeu et les indices visuels (fumée violette, graffitis de chat) aident à repérer les sites. Le guide Push Square est encore incomplet ; aucun total définitif retenu. PowerPyx indique que l’activité reste accessible après l’histoire.",
+      "ch": 3,
+      "zone": "Vice City",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+      "tag": "Guides recoupés — 10/12/2026"
     }
   ]
 }

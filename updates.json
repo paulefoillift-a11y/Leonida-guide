@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-10T05:57:34.485Z",
-  "summary": "10 décembre : guides de plongée recoupés (33 découvertes et 5 collections de Kenton sur 7 pour les 100 %). Activité Kitty Litter documentée par deux guides, sans total définitif retenu. Carte GTA6GPS inchangée à 4 492 repères ; dernier correctif officiel identifié : 8 décembre.",
+  "checkedAt": "2026-12-11T05:55:40Z",
+  "summary": "11 décembre : GTA6GPS annonce une boîte jaune supplémentaire (4 493 repères). Dernier correctif officiel identifié : 8 décembre. Aucun autre ajout suffisamment recoupé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 4 492 repères au 8 décembre, contre 4 494 lors du relevé précédent. Son journal révisé indique trois ajouts le 7 décembre (Xero Food Mart, Maibatsu Pacific Manchez et un repère de météorite), puis trois suppressions le 8 décembre, sans préciser les repères supprimés. Les emplacements individuels ne sont pas indépendamment confirmés. Il ne s’agit pas de nouveau contenu Rockstar.",
+      "desc": "GTA6GPS annonce 4 493 repères au 10 décembre, soit un repère supplémentaire de boîte jaune depuis le 8 décembre (4 492). Il s’agit d’un relevé communautaire, non d’un ajout de contenu Rockstar ; l’emplacement individuel n’est pas indépendamment confirmé.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 10/12/2026"
+      "tag": "Journal de la carte consulté le 11/12/2026"
     },
     {
       "id": "lectures-seuil-100",

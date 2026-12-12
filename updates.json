@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-11T05:55:40Z",
-  "summary": "11 décembre : GTA6GPS annonce une boîte jaune supplémentaire (4 493 repères). Dernier correctif officiel identifié : 8 décembre. Aucun autre ajout suffisamment recoupé.",
+  "checkedAt": "2026-12-12T05:59:15Z",
+  "summary": "12 décembre : fiche Bret complétée avec les neuf animaux Snapmatic et leurs conditions ; carte GTA6GPS stable à 4 493 repères malgré un ajout et une suppression. Dernier correctif officiel : 8 décembre.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 4 493 repères au 10 décembre, soit un repère supplémentaire de boîte jaune depuis le 8 décembre (4 492). Il s’agit d’un relevé communautaire, non d’un ajout de contenu Rockstar ; l’emplacement individuel n’est pas indépendamment confirmé.",
+      "desc": "GTA6GPS annonce 4 493 repères au 11 décembre : une boîte jaune ajoutée et un repère supprimé, soit un total inchangé depuis le 10 décembre. Relevé communautaire, non ajout de contenu Rockstar ; emplacement individuel non recoupé.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 11/12/2026"
+      "tag": "Journal de la carte consulté le 12/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -310,6 +310,17 @@
       "urgent": false,
       "link": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
       "tag": "Guides recoupés — 10/12/2026"
+    },
+    {
+      "id": "e21",
+      "cat": "chapitre",
+      "title": "Bret Vogel",
+      "desc": "Avec Jason, débute les activités de chasse au chapitre 2. Les neuf animaux uniques Snapmatic apparaissent après réception de leur indice par SMS ; inutile de les chercher avant. Ces neuf animaux ne sont pas requis pour les 100 %. Cerf : nord-est de Grayson ; ours noir : sud de Hamlet ; crocodile : secteur Cottonmouth Lake ; alligator : Leaf Links ; sanglier : Wild Hog Point ; alligator des marais : Buckskin Swamp ; coyote : nord de Belville ; renard blanc : Howe Dairy ; panthère : Belpoint Island. Zones indicatives, pas coordonnées exactes.",
+      "ch": 2,
+      "zone": "Port Gellhorn / Leonida",
+      "urgent": false,
+      "link": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "tag": "PowerPyx, VGC et guides du 11/12 recoupés — 12/12/2026"
     }
   ]
 }

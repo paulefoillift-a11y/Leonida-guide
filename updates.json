@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-12T05:59:15Z",
-  "summary": "12 décembre : fiche Bret complétée avec les neuf animaux Snapmatic et leurs conditions ; carte GTA6GPS stable à 4 493 repères malgré un ajout et une suppression. Dernier correctif officiel : 8 décembre.",
+  "checkedAt": "2026-12-13T05:57:18.939Z",
+  "summary": "13 décembre : carte GTA6GPS à 4 494 repères au 12 décembre (+2 événements, −1 repère). Aucun nouveau correctif officiel identifié depuis le 8 décembre ; aucune nouvelle fiche individuelle suffisamment recoupée.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 4 493 repères au 11 décembre : une boîte jaune ajoutée et un repère supprimé, soit un total inchangé depuis le 10 décembre. Relevé communautaire, non ajout de contenu Rockstar ; emplacement individuel non recoupé.",
+      "desc": "GTA6GPS annonce 4 494 repères au 12 décembre : deux événements aléatoires ajoutés à Vice Beach et un repère supprimé, soit +1 net. Relevé communautaire, non ajout de contenu Rockstar ; emplacements individuels et conditions non recoupés.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 12/12/2026"
+      "tag": "Journal de la carte consulté le 13/12/2026"
     },
     {
       "id": "lectures-seuil-100",

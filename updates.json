@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-14T05:55:52Z",
-  "summary": "14 décembre : 4 497 repères GTA6GPS (+3 depuis le 12), commande et objectif WAiNK précisés (100 scans sur 108 selon plusieurs guides). Aucun correctif plus récent que le 8 décembre identifié. Autres nouveautés non suffisamment recoupées.",
+  "checkedAt": "2026-12-15T06:00:11.211Z",
+  "summary": "15 décembre : 4 500 repères GTA6GPS (+3 depuis le dernier relevé), guide des cartes (480 en 18 séries) et route musicale I-297 ajoutés ; flamants revérifiés. Aucun correctif plus récent que le 8 décembre identifié. Route musicale non testée sur Series S.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS annonce 4 497 repères au 14 décembre : un repère divers ajouté le 13 et deux boîtes jaunes le 14, soit +3 depuis le relevé du 12. Relevé communautaire, non ajout de contenu Rockstar ; emplacements individuels non recoupés.",
+      "desc": "GTA6GPS affiche 4 500 repères au 15 décembre, soit +3 depuis notre précédent relevé de 4 497. Le journal révisé indique 4 499 au 14 décembre et, le 15, deux ajouts (événement aléatoire et boîte jaune) et une suppression. Données communautaires, pas de nouveau contenu Rockstar ; emplacements individuels non recoupés.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 14/12/2026"
+      "tag": "Journal de la carte consulté le 15/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -220,8 +220,8 @@
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
-      "link": "https://gta.guide/gta-6/guides/collectibles-100-percent",
-      "tag": "Recoupé avec VI Field Guide et GTA Rocks — 05/12/2026"
+      "link": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359158-pink-flamingos-gta-6-where-to-find-all-125-of-leonida-s-cocaine-flamingos",
+      "tag": "Guides recoupés — source actualisée le 14/12, vérifiée le 15/12/2026"
     },
     {
       "id": "collection-meteorites-optionnelles",
@@ -332,6 +332,28 @@
       "urgent": false,
       "link": "https://gtaculture.com/map/waink-locations",
       "tag": "GTA Culture, GTA6Direct, GTA Playbook et GTA6Pocket recoupés — 14/12/2026"
+    },
+    {
+      "id": "collection-cartes-series",
+      "cat": "collection",
+      "title": "Cartes à collectionner : séries et progression",
+      "desc": "Deux guides concordent sur 480 cartes réparties en 18 séries et 15 séries complètes nécessaires aux 100 %. Red Bull indique aussi trois cartes dans chacun des cinq comtés. La revente chez les prêteurs sur gage ne retire pas les cartes du compteur. Les emplacements individuels ne sont pas tous recoupés.",
+      "ch": 0,
+      "zone": "Leonida",
+      "urgent": false,
+      "link": "https://www.sortiraparis.com/en/what-to-do-in-paris/gaming/articles/359156-gta-6-our-guide-to-completing-your-card-collection-series-by-series",
+      "tag": "Sortiraparis (14/12) et Red Bull (20/11) — vérifiés le 15/12/2026"
+    },
+    {
+      "id": "secret-route-musicale-i297",
+      "cat": "secret",
+      "title": "Route musicale I-297",
+      "desc": "Au sud de Millport, près de la sortie 1, reste sur l’autoroute vers l’ouest. Coupe la radio et roule avec les roues gauches sur les rainures près de la ligne jaune du terre-plein, à environ 113 km/h dans le jeu. Une mélodie évoque le pager de GTA III. Vitesse indicative, sens inverse discuté ; démonstration sur PS5 Pro, fonctionnement spécifique Series S non vérifié.",
+      "ch": 0,
+      "zone": "Millport, I-297",
+      "urgent": false,
+      "link": "https://gta6location.org/discoveries/millport-musical-road/",
+      "tag": "Vidéos de créateurs relayées par Leonida Atlas et GTAVillage — vérifié le 15/12/2026"
     }
   ]
 }

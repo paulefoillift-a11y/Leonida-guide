@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-15T06:00:11.211Z",
-  "summary": "15 décembre : 4 500 repères GTA6GPS (+3 depuis le dernier relevé), guide des cartes (480 en 18 séries) et route musicale I-297 ajoutés ; flamants revérifiés. Aucun correctif plus récent que le 8 décembre identifié. Route musicale non testée sur Series S.",
+  "checkedAt": "2026-12-16T06:03:06Z",
+  "summary": "16 décembre : 4 499 repères GTA6GPS (−1 net), un livre et une boîte jaune ajoutés, trois repères supprimés. Aucun correctif plus récent que le 8 décembre identifié. Aucun ajout individuel suffisamment recoupé ; exploits exclus.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS affiche 4 500 repères au 15 décembre, soit +3 depuis notre précédent relevé de 4 497. Le journal révisé indique 4 499 au 14 décembre et, le 15, deux ajouts (événement aléatoire et boîte jaune) et une suppression. Données communautaires, pas de nouveau contenu Rockstar ; emplacements individuels non recoupés.",
+      "desc": "GTA6GPS affiche 4 499 repères au 16 décembre, contre 4 500 le 15 : un repère de livre et un de boîte jaune ajoutés, trois supprimés. Données communautaires, emplacements individuels non recoupés ; aucun nouveau contenu Rockstar établi.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 15/12/2026"
+      "tag": "Journal de la carte consulté le 16/12/2026"
     },
     {
       "id": "lectures-seuil-100",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-16T06:03:06Z",
-  "summary": "16 décembre : 4 499 repères GTA6GPS (−1 net), un livre et une boîte jaune ajoutés, trois repères supprimés. Aucun correctif plus récent que le 8 décembre identifié. Aucun ajout individuel suffisamment recoupé ; exploits exclus.",
+  "checkedAt": "2026-12-17T06:02:41Z",
+  "summary": "17 décembre : relevé du 16 décembre révisé à 4 501 repères GTA6GPS (+2 depuis notre dernier relevé). Correctif du 8 décembre toujours le dernier identifié ; précision sur le blocage Power Play. Aucun nouvel emplacement individuel suffisamment recoupé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "GTA6GPS affiche 4 499 repères au 16 décembre, contre 4 500 le 15 : un repère de livre et un de boîte jaune ajoutés, trois supprimés. Données communautaires, emplacements individuels non recoupés ; aucun nouveau contenu Rockstar établi.",
+      "desc": "Le journal GTA6GPS révisé indique 4 501 repères au 16 décembre, contre 4 500 le 15 : deux boîtes jaunes, un livre et une météorite ajoutés, trois repères supprimés. Soit deux repères de plus que notre relevé précédent. Données communautaires, emplacements individuels non recoupés.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 16/12/2026"
+      "tag": "Journal de la carte consulté le 17/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -260,12 +260,12 @@
       "id": "patch-20261208",
       "cat": "conseil",
       "title": "Correctif du 8 décembre — Xbox 1.0.3.1",
-      "desc": "Rockstar confirme trois corrections de progression de missions, ainsi que des améliorations des sauvegardes automatiques, de l’affichage des personnages et du décor, de l’indice de recherche, du garage de personnalisation et des textes. Version Xbox 1.0.3.1 et téléchargement d’environ 1,77 Go rapportés par la presse. Aucun nouveau contenu ni gain de fréquence d’images spécifique à la Series S annoncé. Installer la mise à jour, quitter complètement le jeu puis recharger une sauvegarde si un blocage persiste.",
+      "desc": "Rockstar confirme trois corrections de progression de missions, ainsi que des améliorations des sauvegardes automatiques, de l’affichage des personnages et du décor, de l’indice de recherche, du garage de personnalisation et des textes. Version Xbox 1.0.3.1 et téléchargement d’environ 1,77 Go rapportés par la presse. Aucun nouveau contenu ni gain de fréquence d’images spécifique à la Series S annoncé. Installer la mise à jour, quitter complètement le jeu puis recharger une sauvegarde si un blocage persiste. Précision : le blocage des photographies ou du tableau de Power Play figure explicitement dans les notes officielles. En cas de persistance, vérifier la mise à jour, quitter complètement le jeu et reprendre un point de sauvegarde sans écraser les sauvegardes antérieures.",
       "ch": 0,
       "zone": "Xbox Series X|S",
       "urgent": false,
       "link": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s",
-      "tag": "Notes officielles Rockstar du 08/12/2026 ; version Xbox rapportée — vérifié le 09/12/2026"
+      "tag": "Notes officielles Rockstar du 08/12/2026 ; version Xbox rapportée — revérifié le 17/12/2026"
     },
     {
       "id": "e8",

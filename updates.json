@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-17T06:02:41Z",
-  "summary": "17 décembre : relevé du 16 décembre révisé à 4 501 repères GTA6GPS (+2 depuis notre dernier relevé). Correctif du 8 décembre toujours le dernier identifié ; précision sur le blocage Power Play. Aucun nouvel emplacement individuel suffisamment recoupé.",
+  "checkedAt": "2026-12-18T05:55:10Z",
+  "summary": "18 décembre : 4 506 repères GTA6GPS (+5 depuis le dernier relevé), dont deux ajouts le 17 décembre. Notes Rockstar du 8 décembre inchangées sur la page consultée. Deux guides concordent sur le suivi des véhicules remarquables dans le menu Progression ; aucun emplacement individuel nouvellement validé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS révisé indique 4 501 repères au 16 décembre, contre 4 500 le 15 : deux boîtes jaunes, un livre et une météorite ajoutés, trois repères supprimés. Soit deux repères de plus que notre relevé précédent. Données communautaires, emplacements individuels non recoupés.",
+      "desc": "Le journal GTA6GPS indique 4 506 repères au 17 décembre (+5 depuis notre dernier relevé). Le 16 décembre a été révisé à 4 504 : sept ajouts et trois suppressions. Le 17 décembre : une boîte jaune et un événement aléatoire ajoutés. Données communautaires, emplacements individuels non recoupés.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 17/12/2026"
+      "tag": "Journal de la carte consulté le 18/12/2026"
     },
     {
       "id": "lectures-seuil-100",

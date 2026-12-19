@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-18T05:55:10Z",
-  "summary": "18 décembre : 4 506 repères GTA6GPS (+5 depuis le dernier relevé), dont deux ajouts le 17 décembre. Notes Rockstar du 8 décembre inchangées sur la page consultée. Deux guides concordent sur le suivi des véhicules remarquables dans le menu Progression ; aucun emplacement individuel nouvellement validé.",
+  "checkedAt": "2026-12-19T05:57:33Z",
+  "summary": "19 décembre : trois fiches originales précisées sur les variantes d’armes et le revolver ratable du chapitre 1. Les guides divergent sur le nombre d’armes ratables. Carte GTA6GPS inchangée à 4 506 repères ; notes Rockstar du 8 décembre inchangées sur la page consultée. Nouveaux guides de secrets et bonus à recouper.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -354,6 +354,39 @@
       "urgent": false,
       "link": "https://gta6location.org/discoveries/millport-musical-road/",
       "tag": "Vidéos de créateurs relayées par Leonida Atlas et GTAVillage — vérifié le 15/12/2026"
+    },
+    {
+      "id": "e12",
+      "cat": "chapitre",
+      "title": "Donnie’s H&L .38",
+      "desc": "Pendant Don Gone, récupère le revolver dans le coffre de la voiture rouge avant de détruire ou de quitter le véhicule. Conserve une sauvegarde préalable : cette variante peut être manquée définitivement.",
+      "ch": 1,
+      "zone": "Leonida Keys",
+      "urgent": true,
+      "link": "https://gtaside.com/tips/gta6/unique-weapons/",
+      "tag": "GTAside et guides du 17/12 recoupés — 19/12/2026"
+    },
+    {
+      "id": "e78",
+      "cat": "arme",
+      "title": "Donnie’s H&L .38",
+      "desc": "Dans le coffre de la voiture rouge pendant Don Gone, avant sa destruction. Variante temporairement accessible ; conserver une sauvegarde préalable.",
+      "ch": 1,
+      "zone": "Don Gone",
+      "urgent": true,
+      "link": "https://gtaside.com/tips/gta6/unique-weapons/",
+      "tag": "Guides recoupés — 19/12/2026"
+    },
+    {
+      "id": "e166",
+      "cat": "conseil",
+      "title": "Casier d’armes",
+      "desc": "Les variantes uniques récupérées restent disponibles dans les casiers d’armes, pour les deux personnages. Suivi : Progression > Armes > Variantes. Plusieurs guides indiquent 127 variantes en édition standard et 130 avec Ultimate ; les décomptes des armes ratables divergent. Les variantes ne sont pas nécessaires aux 100 %.",
+      "ch": 0,
+      "zone": "Argent et équipement",
+      "urgent": false,
+      "link": "https://gtaculture.com/guides/gta-6-unique-weapon-variants",
+      "tag": "GTA Culture, GTA Playbook, GTAside et VI Field Guide recoupés — 19/12/2026"
     }
   ]
 }

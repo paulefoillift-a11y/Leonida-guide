@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-19T05:57:33Z",
-  "summary": "19 décembre : trois fiches originales précisées sur les variantes d’armes et le revolver ratable du chapitre 1. Les guides divergent sur le nombre d’armes ratables. Carte GTA6GPS inchangée à 4 506 repères ; notes Rockstar du 8 décembre inchangées sur la page consultée. Nouveaux guides de secrets et bonus à recouper.",
+  "checkedAt": "2026-12-20T06:03:00+00:00",
+  "summary": "20 décembre : carte GTA6GPS à 4 507 repères (+1 véhicule signalé à Hamlet, non recoupé indépendamment). Notes Rockstar du 8 décembre inchangées sur la page consultée. Aucune nouvelle fiche individuelle validée.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 506 repères au 17 décembre (+5 depuis notre dernier relevé). Le 16 décembre a été révisé à 4 504 : sept ajouts et trois suppressions. Le 17 décembre : une boîte jaune et un événement aléatoire ajoutés. Données communautaires, emplacements individuels non recoupés.",
+      "desc": "Le journal GTA6GPS indique 4 507 repères au 19 décembre (+1 depuis le dernier relevé). Ajout communautaire : Declasse '80 Impaler (Custom), à Hamlet. Emplacement et conditions non recoupés indépendamment ; aucun total officiel.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 18/12/2026"
+      "tag": "Journal de la carte consulté le 20/12/2026"
     },
     {
       "id": "lectures-seuil-100",

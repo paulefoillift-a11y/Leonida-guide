@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-20T06:03:00+00:00",
-  "summary": "20 décembre : carte GTA6GPS à 4 507 repères (+1 véhicule signalé à Hamlet, non recoupé indépendamment). Notes Rockstar du 8 décembre inchangées sur la page consultée. Aucune nouvelle fiche individuelle validée.",
+  "checkedAt": "2026-12-21T07:02:51+01:00",
+  "summary": "21 décembre : GTA6GPS annonce 4 513 repères (+6). Notes officielles Rockstar du 8 décembre inchangées sur la page consultée. Aucune nouvelle fiche individuelle suffisamment recoupée.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 507 repères au 19 décembre (+1 depuis le dernier relevé). Ajout communautaire : Declasse '80 Impaler (Custom), à Hamlet. Emplacement et conditions non recoupés indépendamment ; aucun total officiel.",
+      "desc": "Le journal GTA6GPS indique 4 513 repères au 20 décembre, soit six ajouts : quatre boîtes jaunes, un événement aléatoire et un véhicule unique. Les emplacements individuels ne sont pas recoupés indépendamment ; ce total communautaire n’est pas officiel.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 20/12/2026"
+      "tag": "Journal de la carte consulté le 21/12/2026"
     },
     {
       "id": "lectures-seuil-100",

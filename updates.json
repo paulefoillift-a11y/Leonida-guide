@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-21T07:02:51+01:00",
-  "summary": "21 décembre : GTA6GPS annonce 4 513 repères (+6). Notes officielles Rockstar du 8 décembre inchangées sur la page consultée. Aucune nouvelle fiche individuelle suffisamment recoupée.",
+  "checkedAt": "2026-12-22T07:01:18+01:00",
+  "summary": "22 décembre : une fiche de personnalisation recoupée (survêtement de Jason chez Endzone). Carte GTA6GPS inchangée à 4 513 repères ; notes Rockstar du 8 décembre inchangées sur la page consultée. Glitches et exploits exclus.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -387,6 +387,17 @@
       "urgent": false,
       "link": "https://gtaculture.com/guides/gta-6-unique-weapon-variants",
       "tag": "GTA Culture, GTA Playbook, GTAside et VI Field Guide recoupés — 19/12/2026"
+    },
+    {
+      "id": "conseil-jason-wrath-track-pants",
+      "cat": "conseil",
+      "title": "Survêtement gris de Jason",
+      "desc": "À Endzone, dans le centre commercial d’Ocean Beach, acheter la tenue Wrath Football Merch directement sur le mannequin à l’entrée plutôt que sur les portants. Le pantalon Liberty City Wrath Track Pants peut ensuite être sélectionné séparément dans la garde-robe, rubrique pantalons de sport. Aucun test spécifique Series S effectué.",
+      "ch": 0,
+      "zone": "Ocean Beach, Endzone du centre commercial",
+      "urgent": false,
+      "link": "https://canary.shacknews.com/article/151745/jason-gray-sweatpants-gta6",
+      "tag": "Shacknews (17/12), GTA Guide (19/12) et WPGG (21/12) concordants — vérifié le 22/12/2026"
     }
   ]
 }

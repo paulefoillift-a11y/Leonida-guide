@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-22T07:01:18+01:00",
-  "summary": "22 décembre : une fiche de personnalisation recoupée (survêtement de Jason chez Endzone). Carte GTA6GPS inchangée à 4 513 repères ; notes Rockstar du 8 décembre inchangées sur la page consultée. Glitches et exploits exclus.",
+  "checkedAt": "2026-12-23T07:00:57+01:00",
+  "summary": "23 décembre : carte communautaire à 4 515 repères (+2 depuis le dernier relevé). Notes Rockstar du 8 décembre inchangées sur la page consultée. Aucun autre ajout suffisamment vérifié ; spoilers et exploits exclus.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 513 repères au 20 décembre, soit six ajouts : quatre boîtes jaunes, un événement aléatoire et un véhicule unique. Les emplacements individuels ne sont pas recoupés indépendamment ; ce total communautaire n’est pas officiel.",
+      "desc": "Le journal GTA6GPS indique 4 515 repères au 22 décembre : un événement aléatoire ajouté le 21 décembre et un repère Ahol Street Art le 22 décembre. Les emplacements individuels ne sont pas recoupés indépendamment ; ce total communautaire n’est pas officiel.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 21/12/2026"
+      "tag": "Journal de la carte consulté le 23/12/2026"
     },
     {
       "id": "lectures-seuil-100",

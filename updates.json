@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-23T07:00:57+01:00",
-  "summary": "23 décembre : carte communautaire à 4 515 repères (+2 depuis le dernier relevé). Notes Rockstar du 8 décembre inchangées sur la page consultée. Aucun autre ajout suffisamment vérifié ; spoilers et exploits exclus.",
+  "checkedAt": "2026-12-24T05:56:20.373Z",
+  "summary": "24 décembre : carte communautaire à 4 520 repères (+5), maison de Noël de Key Lento documentée. Aucun nouveau correctif ni événement de Noël GTA VI confirmé ; spoilers et exploits exclus.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 515 repères au 22 décembre : un événement aléatoire ajouté le 21 décembre et un repère Ahol Street Art le 22 décembre. Les emplacements individuels ne sont pas recoupés indépendamment ; ce total communautaire n’est pas officiel.",
+      "desc": "Le journal GTA6GPS indique 4 520 repères au 23 décembre : deux magazines, un événement aléatoire et une météorite ajoutés ce jour-là. Le relevé du 22 décembre a été révisé à 4 516 repères (une boîte jaune supplémentaire). Les emplacements individuels ne sont pas recoupés indépendamment ; total communautaire non officiel.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 23/12/2026"
+      "tag": "Journal de la carte consulté le 24/12/2026"
     },
     {
       "id": "lectures-seuil-100",
@@ -398,6 +398,17 @@
       "urgent": false,
       "link": "https://canary.shacknews.com/article/151745/jason-gray-sweatpants-gta6",
       "tag": "Shacknews (17/12), GTA Guide (19/12) et WPGG (21/12) concordants — vérifié le 22/12/2026"
+    },
+    {
+      "id": "secret-maison-noel-key-lento",
+      "cat": "secret",
+      "title": "Maison de Noël de Key Lento",
+      "desc": "Sur Sunset Drive, une maison décorée toute l’année s’illumine après le coucher du soleil. Elle peut être scannée comme curiosité WAiNK. Il ne s’agit pas d’un événement saisonnier ni d’un nouveau contenu. Aucun test spécifique Series S effectué.",
+      "ch": 0,
+      "zone": "Key Lento, Sunset Drive",
+      "urgent": false,
+      "link": "https://www.gta-companion.com/news/gta-vi-christmas-update-snow-key-lento-house",
+      "tag": "GTA Companion (23/12), GTA BOOM (20/12) et GTA Six Zone (22/12) concordants — 24/12/2026"
     }
   ]
 }

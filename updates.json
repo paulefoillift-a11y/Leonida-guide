@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-24T05:56:20.373Z",
-  "summary": "24 décembre : carte communautaire à 4 520 repères (+5), maison de Noël de Key Lento documentée. Aucun nouveau correctif ni événement de Noël GTA VI confirmé ; spoilers et exploits exclus.",
+  "checkedAt": "2026-12-25T05:56:18+00:00",
+  "summary": "Trois repères supplémentaires recensés par GTA6GPS le 24 décembre. Deux guides actualisés concordent sur les précautions de sauvegarde et les objectifs 100 % déjà documentés. Aucun nouveau correctif identifié sur la page Rockstar consultée. Aucune nouvelle fiche individuelle validée.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 520 repères au 23 décembre : deux magazines, un événement aléatoire et une météorite ajoutés ce jour-là. Le relevé du 22 décembre a été révisé à 4 516 repères (une boîte jaune supplémentaire). Les emplacements individuels ne sont pas recoupés indépendamment ; total communautaire non officiel.",
+      "desc": "Le journal GTA6GPS indique 4 523 repères au 24 décembre 2026 : un événement aléatoire, un laboratoire Kitty Litter et une boîte jaune supplémentaires. Les emplacements individuels ne sont pas recoupés indépendamment ; total communautaire non officiel.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 24/12/2026"
+      "tag": "Journal de la carte consulté le 25/12/2026"
     },
     {
       "id": "lectures-seuil-100",

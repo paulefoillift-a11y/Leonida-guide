@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-26T07:02:51+01:00",
-  "summary": "Carte GTA6GPS inchangée (4 523 repères au 24 décembre) et notes Rockstar inchangées (8 décembre). Les articles des 24 et 25 décembre ne confirment aucune extension de cinq chapitres en janvier 2027. Une piste concernant des gants ratables reste à recouper. Aucun ajout individuel validé.",
+  "checkedAt": "2026-12-27T06:59:01+01:00",
+  "summary": "Carte GTA6GPS : un repère retiré le 26 décembre (4 522). Notes officielles Rockstar inchangées depuis le 8 décembre. Réduction du vignettage rapportée dans les fichiers du jeu, mais option non accessible et non annoncée officiellement. Aucun ajout individuel validé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 523 repères au 24 décembre 2026 : un événement aléatoire, un laboratoire Kitty Litter et une boîte jaune supplémentaires. Les emplacements individuels ne sont pas recoupés indépendamment ; total communautaire non officiel.",
+      "desc": "Le journal GTA6GPS indique 4 522 repères après le retrait d’un repère le 26 décembre 2026, contre 4 523 le 24 décembre. Le journal ne précise pas le repère retiré. Total communautaire non officiel ; emplacements individuels non recoupés indépendamment.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 25/12/2026"
+      "tag": "Journal de la carte consulté le 27/12/2026"
     },
     {
       "id": "lectures-seuil-100",

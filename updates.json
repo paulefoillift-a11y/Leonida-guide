@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2026-12-29T07:02:05+01:00",
-  "summary": "Carte GTA6GPS inchangée : 4 522 repères, dernier retrait le 26 décembre. Notes officielles Rockstar toujours datées du 8 décembre ; correctif 1.004 non confirmé. Les guides du 28 décembre rappellent les sauvegardes avant les fins de chapitre ; nouvelle piste sur la coiffure de Lucia non recoupée indépendamment. Aucune nouvelle fiche validée.",
+  "checkedAt": "2026-12-30T07:00:52+01:00",
+  "summary": "GTA6GPS : 4 525 repères (+3 nets), quatre boîtes jaunes ajoutées, un renommage et un retrait. Notes officielles Rockstar toujours datées du 8 décembre ; nouvelles options graphiques rapportées mais non disponibles officiellement. Aucun nouvel élément individuel suffisamment recoupé.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS indique 4 522 repères après le retrait d’un repère le 26 décembre 2026, contre 4 523 le 24 décembre. Le journal ne précise pas le repère retiré. Total communautaire non officiel ; emplacements individuels non recoupés indépendamment.",
+      "desc": "Le journal GTA6GPS recense 4 525 repères au 30 décembre 2026 : quatre boîtes jaunes ajoutées et un repère renommé le 29 décembre (4 526), puis un retrait le 30 décembre. Le repère retiré n’est pas précisé. Recensement communautaire non officiel ; emplacements individuels non recoupés indépendamment.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal de la carte consulté le 27/12/2026"
+      "tag": "Journal de la carte consulté le 30/12/2026"
     },
     {
       "id": "lectures-seuil-100",

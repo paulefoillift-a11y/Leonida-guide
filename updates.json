@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checkedAt": "2027-01-01T06:58:51+01:00",
-  "summary": "Au 1er janvier : GTA6GPS recense 4 526 repères (+1 boîte jaune le 31 décembre). Notes Rockstar inchangées depuis le 8 décembre. Guides récents concordants sur les précautions de sauvegarde ; aucune nouvelle fiche individuelle suffisamment recoupée.",
+  "checkedAt": "2027-01-02T06:55:22+01:00",
+  "summary": "Au 2 janvier : GTA6GPS recense 4 539 repères (+13 nets depuis le 31 décembre). Notes Rockstar du 8 décembre inchangées sur la page consultée. Aucun nouvel emplacement individuel suffisamment recoupé ; aucune nouvelle fiche.",
   "entries": [
     {
       "id": "stat-fontaine-capri",
@@ -29,12 +29,12 @@
       "id": "atlas-gps-changelog",
       "cat": "conseil",
       "title": "Carte communautaire : nouveautés",
-      "desc": "Le journal GTA6GPS recense 4 525 repères au 30 décembre 2026 : quatre boîtes jaunes ajoutées et un repère renommé le 29 décembre (4 526), puis un retrait le 30 décembre. Le repère retiré n’est pas précisé. Recensement communautaire non officiel ; emplacements individuels non recoupés indépendamment. Le 31 décembre, une boîte jaune supplémentaire est recensée, portant le total à 4 526 repères.",
+      "desc": "Au 2 janvier 2027, GTA6GPS recense 4 539 repères, contre 4 526 le 31 décembre. Le 1er janvier : 4 boîtes jaunes, 2 événements aléatoires, 1 variante d’arme et 1 œuvre Ahol ajoutés, 1 repère retiré. Le 2 janvier : 3 boîtes jaunes, 2 événements aléatoires et 1 déblocage de style ajoutés. Recensement communautaire non officiel ; emplacements individuels non recoupés indépendamment.",
       "ch": 0,
       "zone": "Leonida",
       "urgent": false,
       "link": "https://gta6gps.com/map/whats-new",
-      "tag": "Journal communautaire consulté le 01/01/2027"
+      "tag": "Journal communautaire consulté le 02/01/2027"
     },
     {
       "id": "lectures-seuil-100",
